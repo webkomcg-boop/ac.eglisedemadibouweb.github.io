@@ -1,0 +1,66 @@
+=====================================================================
+  AC ÉGLISE DE MADIBOU — Version 2.9.2 (nouveau logo officiel)
+  Les Assemblées Chrétiennes AC — Église locale de Madibou, Brazzaville
+=====================================================================
+
+NOUVEAUTÉ v2.9.2 :
+  • Le NOUVEAU LOGO officiel « Les Assemblées Chrétiennes / Église locale
+    de Madibou » (fourni par vous) remplace l'ancien partout :
+      - écran de démarrage (splash),
+      - favicon (icône d'onglet du navigateur),
+      - logo par défaut dans toute l'application,
+      - icône de l'application Windows et icône de lancement Android.
+    Le logo est intégré en fond transparent, net et léger.
+
+Cette livraison contient l'application complète en 3 formats :
+
+  1. AC_EGLISE_MADIBOU_v2.9.2.html
+     → Application web autonome. Ouvrez ce fichier dans un navigateur
+       (Chrome, Edge, Firefox…). Fonctionne 100 % hors ligne.
+
+  2. Setup_AC_Eglise_Madibou_v2.9.2.exe  (Windows)
+     → Installateur Windows. Double-cliquez, suivez l'assistant (français).
+       Raccourcis Bureau + Menu Démarrer. Fenêtre dédiée (Edge/Chrome) ou
+       navigateur par défaut. Aucune connexion Internet requise.
+
+  3. AC_Eglise_Madibou_v2.9.2.apk  (Android)
+     → Application Android (7.0 / API 24 ou plus récent).
+       Copiez l'APK sur le téléphone, autorisez « sources inconnues »,
+       installez. Impression et enregistrement des fichiers intégrés.
+       IMPORTANT : signé avec la même clé que la v2.9.1 → vous pouvez
+       mettre à jour par-dessus sans désinstaller (données conservées).
+
+---------------------------------------------------------------------
+  RAPPEL DES CORRECTIONS v2.9.1 (toujours incluses)
+---------------------------------------------------------------------
+  • Message « la synchronisation cloud est désactivée… » SUPPRIMÉ de
+    l'écran de connexion.
+  • Clé en double « Décédé » et entrée en double « eventStatut » retirées.
+  • Export HTML : ouverture réelle de l'écran de déverrouillage Trésorerie
+    (au lieu d'un appel à une fonction inexistante).
+  • Test de connexion Firebase : code mort corrigé.
+  • Statistiques par type de réunion : tolérantes aux apostrophes
+    typographiques, accents, casse et espaces (compteurs fiables).
+  • Import CSV : « date de lopération » corrigé en « date de l'opération ».
+  • Application testée dans un vrai moteur de navigateur : aucune erreur.
+
+---------------------------------------------------------------------
+  IMPORTANT — SÉCURITÉ (dès la première utilisation)
+---------------------------------------------------------------------
+  Changez les codes initiaux :
+    • Compte admin par défaut :  admin  /  AcMadibou=2022
+      → à modifier dans « Utilisateurs ».
+    • Code Secret Trésorerie par défaut :  2026
+      → à modifier dans « Trésorerie » (Définir le Code Secret).
+  Données stockées LOCALEMENT (IndexedDB). Faites des sauvegardes
+  régulières (Paramètres → Sauvegarde JSON ou export HTML chiffré).
+
+---------------------------------------------------------------------
+  NOTES TECHNIQUES
+---------------------------------------------------------------------
+  • Synchronisation Google Firebase OPTIONNELLE, désactivée par défaut
+    (réactivation sécurisée via App Check dans le module Synchronisation).
+  • Version Android servie via une origine HTTPS locale pour que les
+    empreintes de mots de passe et sauvegardes chiffrées fonctionnent.
+  • Version interne : 5.9 ChurchCRM — révision 2.9.2.
+=====================================================================
